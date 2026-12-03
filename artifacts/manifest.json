@@ -1,0 +1,27 @@
+{
+  "selected": "augmented",
+  "model_sha256": "51cb5a432f3d30e4ca29a45b70e1bad998fc029aeff6896db314ff12546be0ec",
+  "data_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+  "split_indices": "artifacts/split.npz",
+  "split_sha256": "f4c4dee85cb851e3c1d1bb2e93890fbc3fb9353c5b0998b4caec8623eb6267e5",
+  "profile": {
+    "projected_seconds": 48.70290003716946,
+    "size": 10000,
+    "epochs": 8
+  },
+  "seeds": {
+    "split": 42,
+    "initialization": 42,
+    "shuffle": 43,
+    "augmentation": 44
+  },
+  "versions": {
+    "torch": "2.7.1",
+    "numpy": "2.2.6",
+    "Pillow": "11.2.1",
+    "scikit-learn": "1.6.1",
+    "gradio": "5.49.1",
+    "matplotlib": "3.10.3"
+  },
+  "preprocessing": "Light canvas, dark ink, tight crop, aspect-fit to 20x20, geometric center on black 28x28, float32 /255."
+}

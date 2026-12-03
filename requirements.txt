@@ -1,0 +1,11 @@
+torch==2.7.1
+numpy==2.2.6
+Pillow==11.2.1
+scikit-learn==1.6.1
+matplotlib==3.10.3
+gradio==5.49.1
+pytest==8.4.1
+ipykernel==6.29.5
+nbconvert==7.16.6
+notebook==7.4.3
+huggingface-hub==0.35.3
